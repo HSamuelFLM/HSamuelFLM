@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**HSamuelFLM/HSamuelFLM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://github.com/hensamuel"><img src="./assets/header.svg" width="100%" alt="Henrique Samuel — Hardware, Linux e tecnologia" /></a>
 
-Here are some ideas to get you started:
+### Criar. Experimentar. Aprender.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Entusiasta de hardware, Linux e tecnologia.
+
+![Hardware](https://img.shields.io/badge/Hardware-181028?style=for-the-badge&logoColor=c4b5fd)
+![Linux](https://img.shields.io/badge/Linux-181028?style=for-the-badge&logo=linux&logoColor=c4b5fd)
+![CachyOS](https://img.shields.io/badge/CachyOS-181028?style=for-the-badge&logo=archlinux&logoColor=c4b5fd)
+
+---
+
+Conheça meus projetos e acompanhe minhas atividades na minha conta principal.
+
+[![Perfil principal — @hensamuel](https://img.shields.io/badge/Perfil_principal-%40hensamuel-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hensamuel)
+
+[Ver perfil principal →](https://github.com/hensamuel)
+
+</div>
